@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="500" height="536" viewBox="208 0 84 90"
+     role="img" aria-labelledby="title desc">
+  <title id="title">Prenam Pharmacy symbol</title>
+  <desc id="desc">Blue mark formed from three matching rounded loops joined at two vertices.</desc>
+  <g fill="none" stroke="#2857d7" stroke-width="4.1"
+     stroke-linecap="round" stroke-linejoin="round">
+    <!-- Upper-left loop -->
+    <path d="M250 23
+             C242 12 232 7 224 12
+             C215 18 216 29 224 37
+             L232 45 Z"/>
+    <!-- Upper-right loop -->
+    <path d="M250 23
+             C258 12 268 7 276 12
+             C285 18 284 29 276 37
+             L270 45 Z"/>
+    <!-- Lower loop -->
+    <path d="M270 45
+             C282 52 287 63 281 72
+             C275 82 263 83 255 75
+             L249 67 Z"/>
+  </g>
+</svg>
